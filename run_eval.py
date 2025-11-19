@@ -4,8 +4,8 @@ from lambdas.extract.model import extract_fields
 DATA = [
     {
         "id": "doc-001",
-        "text": "Invoice 123 from BRADLEY on 2025-10-01 for $160.00",
-        "expected": {"vendor": "BRADLEY", "invoice_number": "123", "amount_usd": 120.0},
+        "text": "Invoice 123 from ACME on 2025-10-01 for $160.00",
+        "expected": {"vendor": "ACME", "invoice_number": "123", "amount_usd": 120.0},
     },
     {
         "id": "doc-002",
